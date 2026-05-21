@@ -1,1 +1,157 @@
 /* Styles go here */
+/* App.css - DVideo Modern UI */
+
+/* Import Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+  color: #e6edf3;
+  font-family: "Inter", sans-serif;
+  padding-top: 70px; /* for fixed navbar */
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background: #0d1117 !important;
+  border-bottom: 1px solid #30363d;
+  padding: 0.5rem 1.5rem;
+}
+.brand-text {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #58a6ff;
+}
+.navbar .nav-item small {
+  color: #8b949e;
+}
+.identicon {
+  border-radius: 50%;
+  border: 2px solid #58a6ff;
+}
+
+/* Main container */
+.main-container {
+  padding: 2rem 1.5rem;
+}
+
+/* Video player */
+.video-player-wrapper {
+  background: #161b22;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.video-player {
+  width: 100%;
+  max-height: 500px;
+  background: #000;
+}
+.no-video {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #484f58;
+}
+.video-title {
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+  color: #f0f6fc;
+}
+
+/* Upload card */
+.upload-card {
+  background: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.upload-card h5 {
+  color: #58a6ff;
+  font-weight: 600;
+}
+.btn-primary {
+  background: #238636;
+  border-color: #2ea043;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btn-primary:hover {
+  background: #2ea043;
+  border-color: #3fb950;
+}
+.upload-message {
+  font-size: 0.9rem;
+  color: #8b949e;
+  word-break: break-word;
+}
+
+/* Video list */
+.video-list-container {
+  background: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.video-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.video-card:hover {
+  border-color: #58a6ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(88, 166, 255, 0.15);
+}
+.thumbnail {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #000;
+}
+.video-item-title {
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: #c9d1d9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Scrollable sidebar if many videos */
+.video-list-container {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+/* Utility */
+.text-monospace {
+  font-family: "SF Mono", "Fira Code", monospace;
+}
+
+/* Loader */
+#loader {
+  color: #8b949e;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .video-player {
+    max-height: 300px;
+  }
+}
